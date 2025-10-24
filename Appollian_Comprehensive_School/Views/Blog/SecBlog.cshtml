@@ -1,0 +1,63 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<body>
+    <div class="container">
+        <header>
+            <h1>Mark Your Calendars: Our Upcoming Special Week Event</h1>
+            <p>A week of innovation, culture, and community at Appollian.</p>
+        </header>
+
+        <div class="blog-meta">
+            <span>Posted on October 23, 2025</span>
+            <span>By Events Coordinator Mr. John Doe</span>
+        </div>
+
+        <div class="blog-content">
+            <div class="row">
+                <div class="col-md-6 col-6">
+                   <img src="~/images/cultural2.jpg" alt="Students participating in cultural activities">
+                </div>
+                <div class="col-6 col-md-6">
+                    <img src="~/images/white.jpg" alt="Students participating in cultural activities">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-6">
+                   <img src="~/images/cultural3.jpg" alt="Students participating in cultural activities">
+                </div>
+                <div class="col-6 col-md-6">
+                    <img src="~/images/red.jpg" alt="Students participating in cultural activities">
+                </div>
+            </div>
+            <img src="~/images/cultural.jpg" alt="Students participating in cultural activities">
+            <p>Excitement is building at Appollian Comprehensive High School as we announce our annual Special Week, scheduled for November 10-14, 2025! This beloved tradition transforms our Ikorodu campus into a hub of creativity and collaboration, where students, staff, and families come together to celebrate learning beyond the classroom.</p>
+            <h2>What's in Store?</h2>
+            <p>From Art exhibitions to cultural festivals showcasing Nigeria's rich heritage, Special Week is designed to ignite passion and foster inclusivity. Highlights include guest speakers from Lagos tech innovators, a talent showcase, and team-building challenges that embody our core values of excellence and innovation.</p>
+            <p>Last year's event drew over 100 participants, leaving lasting memories and new friendships. This year, we're adding fun activities like sports (Jersey day).</p>
+            <img src="~/images/High school.jpg" alt="STEM workshop in action" style="">
+            <h2>How to Get Involved</h2>
+            <p>Parents and alumni, join us for open sessions! Register via our website or contact the events team at events@appollian.com. Let's make Special Week 2025 unforgettable—your participation empowers our learners!</p>
+        </div>
+
+        <button class="share-btn" onclick="toggleShare()">Share This Post</button>
+        <div id="shareOptions" class="share-options">
+            <button onclick="window.open('https://twitter.com/intent/tweet?url=' + window.location.href)">Twitter</button>
+            <button onclick="window.open('https://api.whatsapp.com/send?text=Check%20out%20this%20post%20from%20Appollian%20Comprehensive%20High%20School!%20' + encodeURIComponent(window.location.href))">WhatsApp</button>
+            <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + window.location.href)">Facebook</button>
+            <button onclick="navigator.clipboard.writeText(window.location.href); alert('Link copied!')">Copy Link</button>
+        </div>
+
+        <div class="comments">
+            <h3>Share Your Thoughts</h3>
+            <button class="comment-toggle" onclick="toggleComments()">Add a Comment</button>
+            <div id="commentSection" class="comment-section">
+                <textarea id="commentInput" placeholder="What are you most excited for in Special Week?"></textarea>
+                <button onclick="submitComment()">Submit Comment</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>

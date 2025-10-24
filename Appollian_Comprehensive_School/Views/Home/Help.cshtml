@@ -1,0 +1,93 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<body>
+    <div class="container">
+        <header>
+            <h1>School Help Center</h1>
+            <p>Find answers to common questions or contact us for support.</p>
+        </header>
+
+        <input type="text" id="searchBar" placeholder="Search FAQs..." onkeyup="filterFAQs()">
+
+        <section id="faqList" class="faq-list">
+            <div class="faq-item">
+                <h3 onclick="toggleAnswer(this)">How do I enroll my child?</h3>
+                <p class="answer">Visit the Admissions Office or call for enrollment details +234 818 967 6197.</p>
+            </div>
+            <div class="faq-item">
+                <h3 onclick="toggleAnswer(this)">What are the school hours?</h3>
+                <p class="answer">School hours are from 7:30 AM to 4:00 PM, Monday through Thursday, and  7:30 AM to 1:00 PM on Friday. After-school programs run until 5:00 PM.</p>
+            </div>
+            <div class="faq-item">
+                <h3 onclick="toggleAnswer(this)">How can I access my child's grades?</h3>
+                <p class="answer">Parents can only access grades through physical visitation to the School.</p>
+            </div>
+            <div class="faq-item">
+                <h3 onclick="toggleAnswer(this)">Who do I contact for counseling services?</h3>
+                <p class="answer">Reach out to the School Counseling Office at +234 818 967 6197 for support with academic or personal issues.</p>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <h2>Still Need Help?</h2>
+            <form id="helpForm" onsubmit="submitForm(event)">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="question">Your Question:</label>
+                <textarea id="question" name="question" rows="5" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+            <p id="formMessage" class="form-message"></p>
+        </section>
+    </div>
+    <script>
+        function toggleAnswer(element) {
+            const answer = element.nextElementSibling;
+            answer.classList.toggle('show');
+        }
+
+        function filterFAQs() {
+            const searchInput = document.getElementById('searchBar').value.toLowerCase();
+            const faqItems = document.getElementsByClassName('faq-item');
+
+            Array.from(faqItems).forEach(item => {
+                const question = item.getElementsByTagName('h3')[0].textContent.toLowerCase();
+                const answer = item.getElementsByClassName('answer')[0].textContent.toLowerCase();
+
+                if (question.includes(searchInput) || answer.includes(searchInput)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Handle form submission
+        function submitForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const question = document.getElementById('question').value;
+            const formMessage = document.getElementById('formMessage');
+
+            // Simulate form submission (replace with actual backend logic)
+            formMessage.textContent = `Thank you, ${name}! Your question has been submitted. We'll get back to you at ${email}.`;
+            formMessage.classList.add('show');
+
+            // Reset form
+            document.getElementById('helpForm').reset();
+
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.classList.remove('show');
+            }, 5000);
+        }</script>
+</body>

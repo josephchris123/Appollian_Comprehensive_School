@@ -1,0 +1,60 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<body>
+    <div class="container">
+        <header class="container">
+            <h1>School Hotlines</h1>
+            <p>Contact the right department quickly and easily.</p>
+        </header>
+        <div class="container ">
+            <input type="text" id="searchBar" placeholder="Search hotlines..." onkeyup="filterHotlines()" class="col-">
+        </div>
+        <div id="hotlineList" class="hotline-list">
+            <div class="hotline-card">
+                <h3>Emergency Services</h3>
+                <p>Call for immediate assistance in case of emergencies.</p>
+                <p><strong>Phone:</strong> (123) 456-7890</p>
+            </div>
+            <div class="hotline-card">
+                <h3>School Counseling</h3>
+                <p>Support for students' mental health and academic guidance.</p>
+                <p><strong>Phone:</strong> +234 805 513 6797</p>
+            </div>
+            <div class="hotline-card">
+                <h3>Admissions Office</h3>
+                <p>Inquiries about enrollment and school programs.</p>
+                <p><strong>Phone:</strong> +234 818 967 6197</p>
+            </div>
+            <div class="hotline-card">
+                <h3>Registrar</h3>
+                <p>Assistance with records and transcripts.</p>
+                <p><strong>Phone:</strong>+234 818 967 6197 </p>
+            </div>
+            <div class="hotline-card">
+                <h3>Charity Organisation</h3>
+                <p>Support for the School.</p>
+                <p><strong>Phone:</strong> +234 818 967 6197</p>
+            </div>
+        </div>
+    </div>
+<script>
+    function filterHotlines() {
+        const searchInput = document.getElementById('searchBar').value.toLowerCase();
+        const hotlineCards = document.getElementsByClassName('hotline-card');
+
+        Array.from(hotlineCards).forEach(card => {
+            const title = card.getElementsByTagName('h3')[0].textContent.toLowerCase();
+            const description = card.getElementsByTagName('p')[0].textContent.toLowerCase();
+
+            if (title.includes(searchInput) || description.includes(searchInput)) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+</script>
+</body>

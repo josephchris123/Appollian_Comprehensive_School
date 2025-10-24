@@ -1,0 +1,104 @@
+﻿<body style="background-color:whitesmoke">
+ 
+
+    <div id="carouselExampleAutoplaying" class="carousel" data-bs-ride="carousel" style="margin:0; padding:0; w">
+        <div class="carousel-inner banner" >
+        
+            <div class="carousel-item active ">
+                <img src="~/images/appolain.jpg" class="d-block w-100 slide" alt="...">
+            </div>
+            <div class="carousel-item ">
+                <img src="~/images/lib.jpg" class="d-block w-100 slide" alt="...">
+            </div>
+            <div class="carousel-item ">
+                <img src="~/images/class.jpg" class="d-block w-100 slide" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="~/images/trip.jpg" class="d-block w-100 slide" alt="...">
+            </div>
+         
+       
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" style="color:black" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+    <div class="bg-white mt-4 mb-4">
+        <h2 class="text-black text-center mt-5">Our Management</h2>
+        <h5 class="text-black text-center mb-5  ">
+            Students First, Knowledge Forward"
+
+        </h5>
+        <div class="team-container">
+            <div class="team-member container2">
+                <div class="card">
+                    <img src="/images/idowu.jpg" alt="Mrs. Idowu" style="width: 180px; border-radius: 50%;" />
+                    <div class="bio">
+                        <h5 style="padding-left: 3em;" class="mt">Mrs. Abosede Idowu<br>Principal</h5>
+                        <p>
+                            Abosede Idowu Doe is a renowned software engineer with over 10 years of experience in web development. He specializes in creating interactive user interfaces and has a passion for open-source projects. In his free time, John enjoys hiking and photography.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/images/faj.jpg" alt="Mrs. Idowu" style="width: 180px; border-radius: 50%;" />
+                    <div class="bio">
+                        <h5 style="padding-left: 3em;" class="mt">Mr. Sunday Fajimi<br>Vice-Principal</h5>
+                        <p>
+                            Sunday Fajimi is a renowned software engineer with over 10 years of experience in web development. He specializes in creating interactive user interfaces and has a passion for open-source projects. In his free time, John enjoys hiking and photography.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/images/obebe.jpg" alt="Mrs. Idowu" style="width: 180px; border-radius: 50%;" />
+                    <div class="bio">
+                        <h5 style="padding-left: 3em;" class="mt">Mr. Fisayo Obebe<br>Bursar</h5>
+                        <p>
+                            Fisayo Obebe is a renowned software engineer with over 10 years of experience in web development. He specializes in creating interactive user interfaces and has a passion for open-source projects. In his free time, John enjoys hiking and photography.
+                        </p>
+                    </div>
+                </div>
+            </div>
+          
+        </div>
+    </div>
+    <div class="blog-section">
+        <h2>Latest Blog Posts</h2>
+        <form asp-action="Blog" asp-controller="Blog">
+            <button class="blog-post product-card">
+                <h3>A.C.S Graduation Ceremony </h3>
+                <article>Published on August 26, 2025 - Our Graduation Ceremony.</article>
+            </button>
+        </form>
+        <form asp-action="SecBlog" asp-controller="Blog">
+            <button class="blog-post product-card">
+                <h3>Upcoming!!</h3>
+                <article>Published on October 16, 2025 - A.C.S. Special week Event</article>
+            </button>
+        </form>
+        <form asp-action="ThirdBlog" asp-controller="Blog">
+            <button class="blog-post product-card " style="margin-bottom:7em">
+                <h3>Admission Is Still Ongoing!!</h3>
+                <article>Published on August 26, 2025 - Register Now!</article>
+            </button>
+        </form>
+    </div>
+    <script>
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.querySelector('.bio').style.opacity = '1';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.querySelector('.bio').style.opacity = '0';
+            });
+        });
+    </script>
+  
+</body>

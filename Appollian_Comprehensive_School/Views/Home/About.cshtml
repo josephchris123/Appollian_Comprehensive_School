@@ -1,0 +1,88 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<body>
+    <div class="container">
+        <header>
+            <h1>About Appolian Comprehensive School</h1>
+            <p>Discover our mission, history, and the values that drive us.</p>
+        </header>
+
+        <section class="mission">
+            <h2>Our Mission</h2>
+            <p>At Appolian Comprehensive School, we are dedicated to fostering academic excellence, critical thinking, and personal growth in a supportive and inclusive environment, preparing students for a bright future.</p>
+        </section>
+
+        <section class="history">
+            <h2>Our History</h2>
+            <p>Founded in 2006, Appolian Comprehensive School has grown from a small community institution to a leading educational establishment. Over the decades, we have empowered thousands of students with knowledge, skills, and values to succeed in a dynamic world.</p>
+        </section>
+
+        <section class="values container">
+            <h2>Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>Excellence</h3>
+                    <p>We strive for the highest standards in education and personal development.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Integrity</h3>
+                    <p>We uphold honesty and ethical behavior in all our actions.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Inclusivity</h3>
+                    <p>We embrace diversity and create a welcoming environment for all.</p>
+                </div>
+                <div class="value-card">
+                    <h3>Innovation</h3>
+                    <p>We encourage creativity and forward-thinking in learning.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team container">
+            <h2>Meet Our Leadership</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="~/images/Idowu.jpg" alt="Principal">
+                    <h3>Mrs. Abosede Idowu</h3>
+                    <p>Principal</p>
+                </div>
+                <div class="team-card">
+                    <img src="~/images/faj.jpg" alt="Vice Principal">
+                    <h3>Mr. Sunday Fajimi</h3>
+                    <p>Vice Principal</p>
+                </div>
+                <div class="team-card">
+                    <img src="~/images/obebe.jpg" alt="Head of Academics">
+                    <h3>Mr. Fisayo Obebe</h3>
+                    <p>School Bursar</p>
+                </div>
+            </div>
+        </section>
+
+       <section class="gallery ">
+            <h2>Our School</h2>
+            <div class="gallery-container">
+                <img src="~/images/appolain.jpg" alt="Campus Image 1" class="gallery-image active">
+                <img src="~/images/WhatsApp Image 2025-10-18 at 20.31.25_4d1f60eb.jpg" alt="Campus Image 2" class="gallery-image">
+                <img src="~/images/app.jpg" alt="Campus Image 3" class="gallery-image">
+                <button class="gallery-btn prev" onclick="changeImage(-1)">&#10094;</button>
+                <button class="gallery-btn next" onclick="changeImage(1)">&#10095;</button>
+            </div>
+        </section>
+    </div>
+    <script>
+        let currentImageIndex = 0;
+        const images = document.getElementsByClassName('gallery-image');
+
+        function changeImage(direction) {
+            images[currentImageIndex].classList.remove('active');
+            currentImageIndex = (currentImageIndex + direction + images.length) % images.length;
+            images[currentImageIndex].classList.add('active');
+        }
+    </script>
+</body>

@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Appllian_Comprenhensive_School</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/js/site.js" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Appllian_Comprenhensive_School.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light  box-shadow mb-3 navs">
+            <div class="container-fluid">
+                       <a asp-action="index" asp-controller="Home"><img src="~/images/Appolian logo.jpg" style="width:80px;border-radius:50%"> </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1 navs ">   
+                        <li class="nav-item">
+                            <a class="nav-link color" style="color:white; margin-left:0" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white"  role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Classes
+                            </a>
+                            <ul class="dropdown-menu bg-white"> 
+                                <li class="nav-item">
+                                    <a class="nav-link text-black" asp-action="Primary" asp-Controller="Class">Primary</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-black" asp-action="Secondary" asp-Controller="Class">Secondary</a>
+                                </li>
+
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle color" style="color:white" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More...
+                            </a>
+                            <ul class="dropdown-menu bg-white">
+                             
+                                <li class="nav-item">
+                                    <a class="nav-link text-black" asp-action="Hotlines" asp-Controller="home">Hotlines</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-black" asp-action="About" asp-Controller="home">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-black" asp-action="help" asp-Controller="home">Help</a>
+                                </li>   
+
+                            </ul>
+                        </li>
+
+                    </ul>
+                    <form asp-action="selection" asp-Controller="class">
+                        <button class="btn btn-outline-secondary p-2" for="dark-outlined">
+                            Register Now!
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <div class="">
+        <footer class=" border-top footer footer2 text-muted ">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>
+                        Appollian Comprehensive High School offers a comprehensive curriculum aligned with Nigeria's national standards, emphasizing both core subjects and extracurricular enrichment. The program spans junior and senior secondary levels, covering sciences, humanities, arts, and vocational skills to equip students for tertiary education and beyond.
+
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li ><a asp-action="index" asp-controller="Home">Home</a></li>
+                        <li><a asp-action="About" asp-controller="Home">About</a></li>
+                        <li><a asp-action="Help" asp-controller="Home">Help</a></li>
+                        <li><a asp-action="Hotlines" asp-controller="Home">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: info@example.com</p>  
+                    <p>
+                        Phone:<br /> +234 805 513 6797<br />
+                               +234 818 967 6197<br />
+                               +234 805 561 4042
+
+                    </p>
+                    <p>
+                        Address: 3 Omodisu Street, Agric, Ikorodu, Lagos State, Nigeria.
+
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">TW</a>
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">LI</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 A.C.S. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

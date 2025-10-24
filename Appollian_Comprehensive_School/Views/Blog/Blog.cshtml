@@ -1,0 +1,47 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<body>
+    <div class="container">
+        <header>
+            <h1>Celebrating Excellence: Our Graduation Ceremony</h1>
+            <p>A milestone of achievements and new beginnings for our graduates.</p>
+        </header>
+
+        <div class="blog-meta">
+            <span>Posted on July 30, 2025</span>
+            <span>By Mrs. Abosede Idowu</span>
+        </div>
+
+        <div class="blog-content">
+            <img src="https://via.placeholder.com/600x400?text=Graduation+Ceremony" alt="Graduates in caps and gowns">
+            <p>As the sun sets on another remarkable year at Appollian Comprehensive High School, we gather to honor our graduating class of 2025. This ceremony, held on the lush grounds of our Ikorodu campus, was a tapestry of joy, reflection, and inspiration. Over 150 students crossed the stage, each carrying the passion for excellence that defines our school community.</p>
+            <h2>Highlights from the Day</h2>
+            <p>The event kicked off with a heartfelt address from our guest speaker, a distinguished alumnus who shared stories of how Appollian ignited their journey to success. Musical performances by our choir and drama club added a vibrant touch, while awards for academic and extracurricular excellence recognized the stars among us.</p>
+            <p>Families filled the auditorium, their cheers echoing as diplomas were presented. Moments like the valedictorian's speech on "Embracing Tomorrow" reminded us why we do this— to empower learners in a conducive environment, fostering not just knowledge, but character and resilience.</p>
+            <img src="https://via.placeholder.com/600x400?text=Diploma+Awards" alt="Award ceremony">
+            <h2>Looking Ahead</h2>
+            <p>As our graduates step into universities and careers, we celebrate their growth and wish them boundless success. Appollian remains a beacon of qualitative education in Lagos. Stay tuned for photos and videos on our social channels!</p>
+        </div>
+
+        <button class="share-btn" onclick="toggleShare()">Share This Post</button>
+        <div id="shareOptions" class="share-options">
+            <button onclick="window.open('https://twitter.com/intent/tweet?url=' + window.location.href)">Twitter</button>
+            <button onclick="window.open('https://api.whatsapp.com/send?text=Check%20out%20this%20post%20from%20Appollian%20Comprehensive%20High%20School!%20' + encodeURIComponent(window.location.href))">WhatsApp</button>
+            <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + window.location.href)">Facebook</button>
+            <button onclick="navigator.clipboard.writeText(window.location.href); alert('Link copied!')">Copy Link</button>
+        </div>
+
+        <div class="comments">
+            <h3>Share Your Thoughts</h3>
+            <button class="comment-toggle" onclick="toggleComments()">Add a Comment</button>
+            <div id="commentSection" class="comment-section">
+                <textarea id="commentInput" placeholder="What are your graduation memories?"></textarea>
+                <button onclick="submitComment()">Submit Comment</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>

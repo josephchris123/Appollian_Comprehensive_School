@@ -1,0 +1,47 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<body>
+    <div class="container">
+        <header>
+            <h1>Doors Still Open: Admissions Still Ongoing!</h1>
+            <p>Join our empowering community—spots available for the new academic year.</p>
+        </header>
+
+        <div class="blog-meta">
+            <span>Posted on October 23, 2025</span>
+            <span>By Admissions Office</span>
+        </div>
+
+        <div class="blog-content">
+            <img src="~/images/class.jpg" alt="Students entering school gates">
+            <p>Great news for aspiring scholars! At Appollian Comprehensive High School, admissions for the 2025-2026 academic year are still underway. Our Ikorodu campus welcomes bright minds ready to thrive in a passionate learning environment that prioritizes qualitative education and holistic development.</p>
+            <h2>Why Choose Appollian?</h2>
+            <p>With small class sizes, dedicated faculty, and a curriculum blending academics with life skills, we prepare students for excellence. From JSS1 to SS3, our programs foster integrity, inclusivity, and innovation—values that have shaped thousands of graduates since our founding.</p>
+            <p>Entrance exams and interviews are scheduled weekly through December. Early application ensures priority placement!</p>
+            <img src="~/images/class2.jpg" alt="Campus tour for prospective students">
+            <h2>Next Steps</h2>
+            <p>Visit our admissions page to download forms or call +234 805 513 6797 for a virtual tour. Scholarships available for deserving candidates. Don't miss your chance—apply today and become part of the Appollian family!</p>
+        </div>
+
+        <button class="share-btn" onclick="toggleShare()">Share This Post</button>
+        <div id="shareOptions" class="share-options">
+            <button onclick="window.open('https://twitter.com/intent/tweet?url=' + window.location.href)">Twitter</button>
+            <button onclick="window.open('https://api.whatsapp.com/send?text=Check%20out%20this%20post%20from%20Appollian%20Comprehensive%20High%20School!%20' + encodeURIComponent(window.location.href))">WhatsApp</button>
+            <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + window.location.href)">Facebook</button>
+            <button onclick="navigator.clipboard.writeText(window.location.href); alert('Link copied!')">Copy Link</button>
+        </div>
+
+        <div class="comments">
+            <h3>Share Your Thoughts</h3>
+            <button class="comment-toggle" onclick="toggleComments()">Add a Comment</button>
+            <div id="commentSection" class="comment-section">
+                <textarea id="commentInput" placeholder="Questions about admissions? Share here!"></textarea>
+                <button onclick="submitComment()">Submit Comment</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
